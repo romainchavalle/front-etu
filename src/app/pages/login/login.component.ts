@@ -3,9 +3,11 @@ import { FormBuilder, FormGroup, Validators } from '@angular/forms';
 import { CommonModule } from '@angular/common';
 import { MaterialModule } from '../../shared/material.module';
 import { UserService } from '../../core/service/user.service';
+import { AuthService } from '../../core/service/auth.service';
 import { Login } from '../../core/models/Login';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { HttpErrorResponse } from '@angular/common/http';
+import { Router } from '@angular/router';
 
 @Component({
     selector: 'app-login',
@@ -16,13 +18,14 @@ import { HttpErrorResponse } from '@angular/common/http';
 })
 export class LoginComponent implements OnInit {
     private userService = inject(UserService);
+    private authService = inject(AuthService);
     private formBuilder = inject(FormBuilder);
     private destroyRef = inject(DestroyRef);
+    private router = inject(Router);
     loginForm: FormGroup = new FormGroup({});
     submitted: boolean = false;
     loading: boolean = false;
     errorMessage: string = '';
-    successToken: string = '';
 
     ngOnInit() {
         this.loginForm = this.formBuilder.group(
@@ -40,7 +43,6 @@ export class LoginComponent implements OnInit {
     onSubmit(): void {
         this.submitted = true;
         this.errorMessage = '';
-        this.successToken = '';
         if (this.loginForm.invalid) {
             return;
         }
@@ -54,7 +56,8 @@ export class LoginComponent implements OnInit {
             .subscribe({
                 next: (token: string) => {
                     this.loading = false;
-                    this.successToken = token;
+                    this.authService.saveToken(token);
+                    this.router.navigate(['/students']);
                 },
                 error: (error: HttpErrorResponse) => {
                     this.loading = false;
@@ -77,7 +80,6 @@ export class LoginComponent implements OnInit {
     onReset(): void {
         this.submitted = false;
         this.errorMessage = '';
-        this.successToken = '';
         this.loginForm.reset();
     }
 }
