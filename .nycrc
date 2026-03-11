@@ -1,0 +1,12 @@
+{
+  "all": true,
+  "include": ["src/**/*.ts"],
+  "exclude": [
+    "src/**/*.spec.ts",
+    "src/main.ts",
+    "src/**/*.module.ts",
+    "cypress/**"
+  ],
+  "reporter": ["html", "text-summary"],
+  "report-dir": "coverage/e2e"
+}

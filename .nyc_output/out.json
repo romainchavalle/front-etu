@@ -1,0 +1,164 @@
+{
+  "C:/Users/romai/.gemini/antigravity/scratch/OPENCLASSROOMS/improve-app/frontend/src/app/app.component.ts": {
+    "path": "C:/Users/romai/.gemini/antigravity/scratch/OPENCLASSROOMS/improve-app/frontend/src/app/app.component.ts",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/romai/.gemini/antigravity/scratch/OPENCLASSROOMS/improve-app/frontend/src/app/app.config.ts": {
+    "path": "C:/Users/romai/.gemini/antigravity/scratch/OPENCLASSROOMS/improve-app/frontend/src/app/app.config.ts",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/romai/.gemini/antigravity/scratch/OPENCLASSROOMS/improve-app/frontend/src/app/app.routes.ts": {
+    "path": "C:/Users/romai/.gemini/antigravity/scratch/OPENCLASSROOMS/improve-app/frontend/src/app/app.routes.ts",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/romai/.gemini/antigravity/scratch/OPENCLASSROOMS/improve-app/frontend/src/app/core/guard/auth.guard.ts": {
+    "path": "C:/Users/romai/.gemini/antigravity/scratch/OPENCLASSROOMS/improve-app/frontend/src/app/core/guard/auth.guard.ts",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/romai/.gemini/antigravity/scratch/OPENCLASSROOMS/improve-app/frontend/src/app/core/interceptor/auth.interceptor.ts": {
+    "path": "C:/Users/romai/.gemini/antigravity/scratch/OPENCLASSROOMS/improve-app/frontend/src/app/core/interceptor/auth.interceptor.ts",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/romai/.gemini/antigravity/scratch/OPENCLASSROOMS/improve-app/frontend/src/app/core/models/Login.ts": {
+    "path": "C:/Users/romai/.gemini/antigravity/scratch/OPENCLASSROOMS/improve-app/frontend/src/app/core/models/Login.ts",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/romai/.gemini/antigravity/scratch/OPENCLASSROOMS/improve-app/frontend/src/app/core/models/Register.ts": {
+    "path": "C:/Users/romai/.gemini/antigravity/scratch/OPENCLASSROOMS/improve-app/frontend/src/app/core/models/Register.ts",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/romai/.gemini/antigravity/scratch/OPENCLASSROOMS/improve-app/frontend/src/app/core/models/Student.ts": {
+    "path": "C:/Users/romai/.gemini/antigravity/scratch/OPENCLASSROOMS/improve-app/frontend/src/app/core/models/Student.ts",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/romai/.gemini/antigravity/scratch/OPENCLASSROOMS/improve-app/frontend/src/app/core/service/auth.service.ts": {
+    "path": "C:/Users/romai/.gemini/antigravity/scratch/OPENCLASSROOMS/improve-app/frontend/src/app/core/service/auth.service.ts",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/romai/.gemini/antigravity/scratch/OPENCLASSROOMS/improve-app/frontend/src/app/core/service/student.service.ts": {
+    "path": "C:/Users/romai/.gemini/antigravity/scratch/OPENCLASSROOMS/improve-app/frontend/src/app/core/service/student.service.ts",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/romai/.gemini/antigravity/scratch/OPENCLASSROOMS/improve-app/frontend/src/app/core/service/user-mock.service.ts": {
+    "path": "C:/Users/romai/.gemini/antigravity/scratch/OPENCLASSROOMS/improve-app/frontend/src/app/core/service/user-mock.service.ts",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/romai/.gemini/antigravity/scratch/OPENCLASSROOMS/improve-app/frontend/src/app/core/service/user.service.ts": {
+    "path": "C:/Users/romai/.gemini/antigravity/scratch/OPENCLASSROOMS/improve-app/frontend/src/app/core/service/user.service.ts",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/romai/.gemini/antigravity/scratch/OPENCLASSROOMS/improve-app/frontend/src/app/pages/login/login.component.ts": {
+    "path": "C:/Users/romai/.gemini/antigravity/scratch/OPENCLASSROOMS/improve-app/frontend/src/app/pages/login/login.component.ts",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/romai/.gemini/antigravity/scratch/OPENCLASSROOMS/improve-app/frontend/src/app/pages/register/register.component.ts": {
+    "path": "C:/Users/romai/.gemini/antigravity/scratch/OPENCLASSROOMS/improve-app/frontend/src/app/pages/register/register.component.ts",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/romai/.gemini/antigravity/scratch/OPENCLASSROOMS/improve-app/frontend/src/app/pages/student-create/student-create.component.ts": {
+    "path": "C:/Users/romai/.gemini/antigravity/scratch/OPENCLASSROOMS/improve-app/frontend/src/app/pages/student-create/student-create.component.ts",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/romai/.gemini/antigravity/scratch/OPENCLASSROOMS/improve-app/frontend/src/app/pages/student-detail/student-detail.component.ts": {
+    "path": "C:/Users/romai/.gemini/antigravity/scratch/OPENCLASSROOMS/improve-app/frontend/src/app/pages/student-detail/student-detail.component.ts",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/romai/.gemini/antigravity/scratch/OPENCLASSROOMS/improve-app/frontend/src/app/pages/student-edit/student-edit.component.ts": {
+    "path": "C:/Users/romai/.gemini/antigravity/scratch/OPENCLASSROOMS/improve-app/frontend/src/app/pages/student-edit/student-edit.component.ts",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/romai/.gemini/antigravity/scratch/OPENCLASSROOMS/improve-app/frontend/src/app/pages/student-list/student-list.component.ts": {
+    "path": "C:/Users/romai/.gemini/antigravity/scratch/OPENCLASSROOMS/improve-app/frontend/src/app/pages/student-list/student-list.component.ts",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  }
+}
