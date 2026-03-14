@@ -4,7 +4,7 @@
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
-    "start:instrumented": "ng serve",
+    "start:instrumented": "ng run etudiant-frontend:serve-instrumented",
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
     "test": "jest",
@@ -29,7 +29,7 @@
     "zone.js": "~0.15.0"
   },
   "devDependencies": {
-    "@angular-builders/custom-webpack": "^21.0.3",
+    "@angular-builders/custom-webpack": "^19.0.1",
     "@angular-devkit/build-angular": "^19.0.7",
     "@angular/cli": "^19.2.16",
     "@angular/compiler-cli": "^19.2.0",

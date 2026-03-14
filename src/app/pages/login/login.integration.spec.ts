@@ -56,6 +56,10 @@ describe('LoginComponent (Integration)', () => {
         expect(component.loginForm.valid).toBe(true);
         expect(component.loading).toBe(false);
 
+        // Verify getter
+        expect(component.form).toBeTruthy();
+        expect(component.form['login']).toBeDefined();
+
         // Submit form
         component.onSubmit();
 
@@ -95,5 +99,38 @@ describe('LoginComponent (Integration)', () => {
         expect(component.errorMessage).toBe('Bad credentials');
         expect(routerMock.navigate).not.toHaveBeenCalled();
         expect(authServiceMock.saveToken).not.toHaveBeenCalled();
+    });
+
+    it('should display error message when backend returns a plain string error', () => {
+        const formData: Login = { login: 'testuser', password: 'wrongpassword' };
+        component.loginForm.patchValue(formData);
+        component.onSubmit();
+
+        const req = httpTestingController.expectOne('/api/login');
+        req.flush('Plain error string', { status: 400, statusText: 'Bad Request' });
+
+        expect(component.errorMessage).toBe('Plain error string');
+    });
+
+    it('should display error message when backend returns a JSON string error', () => {
+        const formData: Login = { login: 'testuser', password: 'wrongpassword' };
+        component.loginForm.patchValue(formData);
+        component.onSubmit();
+
+        const req = httpTestingController.expectOne('/api/login');
+        req.flush('{"message": "JSON string error"}', { status: 400, statusText: 'Bad Request' });
+
+        expect(component.errorMessage).toBe('JSON string error');
+    });
+
+    it('should display default error message when backend returns empty error or unknown structure', () => {
+        const formData: Login = { login: 'testuser', password: 'wrongpassword' };
+        component.loginForm.patchValue(formData);
+        component.onSubmit();
+
+        const req = httpTestingController.expectOne('/api/login');
+        req.flush(null, { status: 500, statusText: 'Server Error' });
+
+        expect(component.errorMessage).toBe('An error occurred. Please try again.');
     });
 });

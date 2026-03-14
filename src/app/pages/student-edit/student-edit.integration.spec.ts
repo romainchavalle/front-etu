@@ -58,6 +58,10 @@ describe('StudentEditComponent (Integration)', () => {
         fixture.detectChanges();
 
         expect(component.loadingData).toBe(false);
+        // Verify getter
+        expect(component.form).toBeTruthy();
+        expect(component.form['firstName']).toBeDefined();
+
         // Form should now have the initial values loaded
         expect(component.studentForm.value.firstName).toBe(initialStudent.firstName);
 
@@ -84,5 +88,50 @@ describe('StudentEditComponent (Integration)', () => {
 
         expect(routerMock.navigate).toHaveBeenCalledWith(['/students']);
         expect(component.loading).toBe(true); // Component does not reset loading on success since it navigates away
+    });
+
+    it('should handle error when fetching student fails (e.g. 404)', () => {
+        fixture.detectChanges();
+
+        const getReq = httpTestingController.expectOne(`/api/students/${validStudentId}`);
+        getReq.flush(null, { status: 404, statusText: 'Not Found' });
+        fixture.detectChanges();
+
+        expect(component.loadingData).toBe(false);
+        expect(component.errorMessage).toBe('Student not found.');
+    });
+
+    it('should handle error when updating student fails', () => {
+        fixture.detectChanges();
+
+        const getReq = httpTestingController.expectOne(`/api/students/${validStudentId}`);
+        getReq.flush(initialStudent);
+        fixture.detectChanges();
+
+        component.studentForm.patchValue({ firstName: 'New' });
+        component.onSubmit();
+
+        const putReq = httpTestingController.expectOne(`/api/students/${validStudentId}`);
+        putReq.flush({ message: 'Validation failed' }, { status: 400, statusText: 'Bad Request' });
+
+        expect(component.loading).toBe(false);
+        expect(component.errorMessage).toBe('Validation failed');
+    });
+
+    it('should handle default error string when updating student fails', () => {
+        fixture.detectChanges();
+
+        const getReq = httpTestingController.expectOne(`/api/students/${validStudentId}`);
+        getReq.flush(initialStudent);
+        fixture.detectChanges();
+
+        component.studentForm.patchValue({ firstName: 'New' });
+        component.onSubmit();
+
+        const putReq = httpTestingController.expectOne(`/api/students/${validStudentId}`);
+        putReq.flush(null, { status: 500, statusText: 'Server Error' });
+
+        expect(component.loading).toBe(false);
+        expect(component.errorMessage).toBe('Failed to update student.');
     });
 });
