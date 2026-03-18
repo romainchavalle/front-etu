@@ -44,6 +44,10 @@ To execute unit tests with the [Jest](https://jestjs.io/) test runner, use the f
 jest
 ```
 
+- Coverage :
+<img width="1913" height="770" alt="Capture d’écran 2026-03-18 192305" src="https://github.com/user-attachments/assets/044d0069-b4e9-4c32-80ca-151aea9f07c6" />
+
+
 ## Running end-to-end tests
 
 For end-to-end (e2e) testing, run:
@@ -53,6 +57,10 @@ ng e2e
 ```
 
 Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+
+- Coverage :
+<img width="1910" height="757" alt="Capture d’écran 2026-03-18 192241" src="https://github.com/user-attachments/assets/531d6dd7-89c1-478d-a2cd-a52cd0bad0dd" />
+
 
 ## Additional Resources
 
