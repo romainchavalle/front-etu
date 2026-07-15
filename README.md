@@ -1,4 +1,4 @@
-# ðŸŽ“ Student Portal - Frontend (Angular)
+# 🎓 Student Portal - Frontend (Angular)
 
 > A modern, secure, and rigorously tested Single Page Application (SPA) for student management.
 
@@ -8,7 +8,7 @@
 ![Cypress](https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white)
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
 
-## ðŸ“– Overview
+## 📖 Overview
 
 The **Student Portal Frontend** is an enterprise-grade Angular application designed to interact with a secure Java/Spring Boot backend API. It features a complete CRUD interface for managing student records, protected by JWT authentication workflows.
 
@@ -16,26 +16,26 @@ This project strongly emphasizes **Code Quality and Test-Driven Development (TDD
 
 ---
 
-## ðŸ—ï¸ Architecture & Features
+## 🏗️ Architecture & Features
 
 The application is structured using Angular's best practices, with a strict separation between core logic, shared UI, and feature pages.
 
-### ðŸ” Security & Core
+### 🔐 Security & Core
 - **JWT Authentication Flow:** Fully implemented login and registration system.
 - **Route Protection:** Uses an `AuthGuard` (`src/app/core/guard/auth.guard.ts`) to prevent unauthorized access to protected routes.
 - **HTTP Interceptors:** An `AuthInterceptor` automatically injects Bearer tokens into outgoing API requests.
 
-### ðŸ‘¥ Student Management (CRUD)
+### 👥 Student Management (CRUD)
 - **Student List:** Displays all students with pagination/filtering.
 - **Student Creation/Edition:** Reactive Forms for creating and updating student profiles.
 - **Student Details:** Dedicated view for individual student data.
 
-### ðŸŽ¨ UI / UX
+### 🎨 UI / UX
 - **Angular Material:** The entire UI is built using the `shared/material.module.ts` for a clean, responsive, and accessible Google Material Design interface.
 
 ---
 
-## ðŸ§ª Comprehensive Testing Suite
+## 🧪 Comprehensive Testing Suite
 
 This project stands out for its rigorous testing implementation, covering the entire application lifecycle.
 
@@ -55,7 +55,7 @@ Every single component and service is paired with its test files:
 
 ---
 
-## ðŸš€ Getting Started
+## 🚀 Getting Started
 
 ### Prerequisites
 - Node.js (v18+)
