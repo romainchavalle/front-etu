@@ -8,11 +8,16 @@
 ![Cypress](https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white)
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
 
-## 📖 Overview
+## 📖 Overview & Business Logic
 
-The **Student Portal Frontend** is an enterprise-grade Angular application designed to interact with a secure Java/Spring Boot backend API. It features a complete CRUD interface for managing student records, protected by JWT authentication workflows.
+The **Student Portal Frontend** is the user interface designed for university administrators and teaching staff to manage student data.
 
-This project strongly emphasizes **Code Quality and Test-Driven Development (TDD)**, featuring exhaustive unit, integration, and End-to-End (E2E) testing.
+From a **functional perspective**, it enables staff to:
+- Browse and search a directory of enrolled students.
+- Register new students and edit their academic profiles.
+- Securely authenticate into the system to access sensitive data.
+
+From a **technical perspective**, it is an enterprise-grade Angular application designed to interact with a secure Java/Spring Boot backend API. This project strongly emphasizes **Code Quality and Test-Driven Development (TDD)**, featuring exhaustive unit, integration, and End-to-End (E2E) testing.
 
 ---
 
