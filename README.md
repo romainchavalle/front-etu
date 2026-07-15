@@ -1,67 +1,95 @@
-# EtudiantFrontend
+# ðŸŽ“ Student Portal - Frontend (Angular)
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.16.
+> A modern, secure, and rigorously tested Single Page Application (SPA) for student management.
 
-## Development server
+![Angular](https://img.shields.io/badge/Angular_19-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![Angular Material](https://img.shields.io/badge/Material-3f51b5?style=for-the-badge&logo=angular&logoColor=white)
+![Cypress](https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
 
-To start a local development server, run:
+## ðŸ“– Overview
 
-```bash
-ng serve
-```
+The **Student Portal Frontend** is an enterprise-grade Angular application designed to interact with a secure Java/Spring Boot backend API. It features a complete CRUD interface for managing student records, protected by JWT authentication workflows.
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+This project strongly emphasizes **Code Quality and Test-Driven Development (TDD)**, featuring exhaustive unit, integration, and End-to-End (E2E) testing.
 
-## Code scaffolding
+---
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## ðŸ—ï¸ Architecture & Features
 
-```bash
-ng generate component component-name
-```
+The application is structured using Angular's best practices, with a strict separation between core logic, shared UI, and feature pages.
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+### ðŸ” Security & Core
+- **JWT Authentication Flow:** Fully implemented login and registration system.
+- **Route Protection:** Uses an `AuthGuard` (`src/app/core/guard/auth.guard.ts`) to prevent unauthorized access to protected routes.
+- **HTTP Interceptors:** An `AuthInterceptor` automatically injects Bearer tokens into outgoing API requests.
 
-```bash
-ng generate --help
-```
+### ðŸ‘¥ Student Management (CRUD)
+- **Student List:** Displays all students with pagination/filtering.
+- **Student Creation/Edition:** Reactive Forms for creating and updating student profiles.
+- **Student Details:** Dedicated view for individual student data.
 
-## Building
+### ðŸŽ¨ UI / UX
+- **Angular Material:** The entire UI is built using the `shared/material.module.ts` for a clean, responsive, and accessible Google Material Design interface.
 
-To build the project run:
+---
 
-```bash
-ng build
-```
+## ðŸ§ª Comprehensive Testing Suite
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+This project stands out for its rigorous testing implementation, covering the entire application lifecycle.
 
-## Running unit tests
+### 1. End-to-End (E2E) Testing with Cypress
+Located in `cypress/e2e/`, the Cypress suite runs automated browser tests simulating real user journeys against mocked backend data (`fixtures/`):
+- `1-register.cy.ts` & `2-login.cy.ts`
+- `3-student-list.cy.ts`
+- `4-student-create.cy.ts`
+- `5-student-detail.cy.ts`
+- `6-student-edit.cy.ts`
 
-To execute unit tests with the [Jest](https://jestjs.io/) test runner, use the following command:
+### 2. Unit & Integration Testing
+Every single component and service is paired with its test files:
+- **Unit Tests (`*.spec.ts`):** Isolated component logic and service mocking.
+- **Integration Tests (`*.integration.spec.ts`):** Ensuring component interactions and DOM updates work as expected.
+- **Code Coverage:** Managed by Istanbul (`webpack.istanbul.js`) to guarantee high test coverage.
 
-```bash
-jest
-```
+---
 
-- Coverage :
-<img width="1913" height="770" alt="Capture d’écran 2026-03-18 192305" src="https://github.com/user-attachments/assets/044d0069-b4e9-4c32-80ca-151aea9f07c6" />
+## ðŸš€ Getting Started
 
+### Prerequisites
+- Node.js (v18+)
+- Angular CLI (v19+)
 
-## Running end-to-end tests
+### Installation
 
-For end-to-end (e2e) testing, run:
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/romainchavalle/student-portal-frontend.git
+   cd student-portal-frontend
+   ```
 
-```bash
-ng e2e
-```
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+3. **Start the Development Server:**
+   ```bash
+   ng serve
+   ```
+   Navigate to `http://localhost:4200/`.
 
-- Coverage :
-<img width="1910" height="757" alt="Capture d’écran 2026-03-18 192241" src="https://github.com/user-attachments/assets/531d6dd7-89c1-478d-a2cd-a52cd0bad0dd" />
+### Running Tests
 
+- **Run Unit/Integration tests:**
+  ```bash
+  npm run test
+  ```
+- **Run E2E Cypress tests:**
+  ```bash
+  npx cypress open
+  ```
 
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+---
+*Developed by Romain Chavalle.*
